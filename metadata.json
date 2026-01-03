@@ -1,0 +1,7 @@
+{
+  "name": "Namin Guide",
+  "description": "A modern tourism guide application for Namin County featuring popular locations and categories.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
